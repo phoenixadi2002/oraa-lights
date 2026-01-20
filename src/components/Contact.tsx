@@ -10,6 +10,8 @@ import kajariaLogo from "@/assets/Kajaria.png";
 import mahakLogo from "@/assets/Mahak.jpg";
 import signatureGlobalLogo from "@/assets/Signature Global.jpg";
 import sciLogo from "@/assets/scillogo.png";
+import chaayosLogo from "@/assets/Chaayos-1588578042851.avif";
+import aiplLogo from "@/assets/aipl-client.jpeg";
 
 const Contact = () => {
   const { toast } = useToast();
@@ -77,6 +79,8 @@ const Contact = () => {
     { name: "Mahak", logo: mahakLogo },
     { name: "Signature Global", logo: signatureGlobalLogo },
     { name: "SCI", logo: sciLogo },
+    { name: "Chaayos", logo: chaayosLogo },
+    { name: "AIPL", logo: aiplLogo },
   ];
 
   return (
