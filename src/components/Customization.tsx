@@ -1,18 +1,26 @@
 import { Instagram } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import decorative1 from "@/assets/decorative1.webp";
+import decorative2 from "@/assets/decorative2.webp";
+import outdoor1 from "@/assets/outdoor1.webp";
+import decorative3 from "@/assets/decorative3.webp";
+import decorative4 from "@/assets/decorative4.jpg";
+import decorative5 from "@/assets/decorative5.webp";
+import outdoor2 from "@/assets/outdoor2.webp";
+import gateLights from "@/assets/gate-lights.jpg";
 
 const Customization = () => {
   // Placeholder grid items for customization showcase
   const galleryItems = Array(8).fill(null);
   const galleryImages = [
-    "/src/assets/decorative1.webp",
-    "/src/assets/decorative2.webp",
-    "/src/assets/outdoor1.webp",
-    "/src/assets/decorative3.webp",
-    "/src/assets/decorative4.jpg",
-    "/src/assets/decorative5.webp",
-    "/src/assets/outdoor2.webp",
-    "/src/assets/gate-lights.jpg",
+    decorative1,
+    decorative2,
+    outdoor1,
+    decorative3,
+    decorative4,
+    decorative5,
+    outdoor2,
+    gateLights,
   ];
 
   return (

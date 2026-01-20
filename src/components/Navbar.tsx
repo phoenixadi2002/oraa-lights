@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import logo from "@/assets/ORAA_Logo-removebg-preview.png";
 
 const Navbar = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -35,7 +36,7 @@ const Navbar = () => {
           <div className="text-2xl font-bold">
             <span className="text-gradient glow">
               <img
-                src="/src/assets/ORAA_Logo-removebg-preview.png"
+                src={logo}
                 alt="logo"
                 className="h-12 w-12"
               ></img>{" "}

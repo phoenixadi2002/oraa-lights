@@ -1,4 +1,5 @@
 import { Instagram, Mail, Phone } from "lucide-react";
+import logo from "@/assets/ORAA_Logo-removebg-preview.png";
 
 const Footer = () => {
   return (
@@ -10,7 +11,7 @@ const Footer = () => {
               <span className="text-gradient">
                 {" "}
                 <img
-                  src="/src/assets/ORAA_Logo-removebg-preview.png"
+                  src={logo}
                   alt="logo"
                   className="h-12 w-12"
                 ></img>{" "}
