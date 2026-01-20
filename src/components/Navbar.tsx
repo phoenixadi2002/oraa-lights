@@ -63,6 +63,12 @@ const Navbar = () => {
               Outdoor
             </button>
             <button
+              onClick={() => scrollToSection("decorative")}
+              className="text-foreground hover:text-primary transition-colors"
+            >
+              Decorative
+            </button>
+            <button
               onClick={() => scrollToSection("customization")}
               className="text-foreground hover:text-primary transition-colors"
             >
@@ -105,6 +111,12 @@ const Navbar = () => {
               className="block w-full text-left text-foreground hover:text-primary transition-colors py-2"
             >
               Outdoor
+            </button>
+            <button
+              onClick={() => scrollToSection("decorative")}
+              className="block w-full text-left text-foreground hover:text-primary transition-colors py-2"
+            >
+              Decorative
             </button>
             <button
               onClick={() => scrollToSection("customization")}

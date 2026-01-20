@@ -1,4 +1,7 @@
+import { useState } from "react";
 import { Card, CardContent } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
+import ProductModal from "@/components/ProductModal";
 import downlightsImg from "@/assets/downlights.jpg";
 import trackLightsImg from "@/assets/track-lights.jpg";
 import magneticLightsImg from "@/assets/magnetic-lights.jpg";
@@ -21,7 +24,29 @@ const products = [
   },
 ];
 
+// Extended product list for modal
+const allProducts = [
+  ...products,
+  {
+    title: "LED Panels",
+    description: "Energy-efficient flat panel lights for uniform illumination",
+    image: downlightsImg,
+  },
+  {
+    title: "LED Battens",
+    description: "Linear lighting solutions for commercial and residential spaces",
+    image: trackLightsImg,
+  },
+  {
+    title: "Spot Lights",
+    description: "Focused directional lighting for highlighting specific areas",
+    image: magneticLightsImg,
+  },
+];
+
 const ArchitecturalLights = () => {
+  const [isModalOpen, setIsModalOpen] = useState(false);
+
   return (
     <section id="architectural" className="py-24 bg-background">
       <div className="container mx-auto px-6">
@@ -36,12 +61,13 @@ const ArchitecturalLights = () => {
           </p>
         </div>
 
-        <div className="grid md:grid-cols-3 gap-8">
+        <div className="grid md:grid-cols-3 gap-8 mb-8">
           {products.map((product, index) => (
             <Card
               key={index}
-              className="overflow-hidden bg-card border-border card-hover"
+              className="overflow-hidden bg-card border-border card-hover cursor-pointer"
               style={{ animationDelay: `${index * 0.2}s` }}
+              onClick={() => setIsModalOpen(true)}
             >
               <div className="relative h-64 overflow-hidden">
                 <img
@@ -59,7 +85,22 @@ const ArchitecturalLights = () => {
           ))}
         </div>
 
+        <div className="text-center">
+          <Button
+            onClick={() => setIsModalOpen(true)}
+            variant="outline"
+            className="border-primary text-primary hover:bg-primary hover:text-primary-foreground"
+          >
+            View All Products
+          </Button>
+        </div>
 
+        <ProductModal
+          open={isModalOpen}
+          onOpenChange={setIsModalOpen}
+          title="Architectural Lights"
+          products={allProducts}
+        />
       </div>
     </section>
   );

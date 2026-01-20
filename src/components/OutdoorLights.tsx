@@ -1,7 +1,12 @@
+import { useState } from "react";
 import { Card, CardContent } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
+import ProductModal from "@/components/ProductModal";
 import wallLightsImg from "@/assets/wall-lights.jpg";
 import gateLightsImg from "@/assets/gate-lights.jpg";
 import facadeLightsImg from "@/assets/facade-lights.jpg";
+import outdoor1Img from "@/assets/outdoor1.webp";
+import outdoor2Img from "@/assets/outdoor2.webp";
 
 const products = [
   {
@@ -21,7 +26,29 @@ const products = [
   },
 ];
 
+// Extended product list for modal
+const allProducts = [
+  ...products,
+  {
+    title: "Garden Lights",
+    description: "Elegant lighting solutions for gardens and pathways",
+    image: outdoor1Img,
+  },
+  {
+    title: "Security Lights",
+    description: "Bright, motion-activated lights for safety and security",
+    image: outdoor2Img,
+  },
+  {
+    title: "Pool Lights",
+    description: "Waterproof lighting for pools and water features",
+    image: gateLightsImg,
+  },
+];
+
 const OutdoorLights = () => {
+  const [isModalOpen, setIsModalOpen] = useState(false);
+
   return (
     <section id="outdoor" className="py-24 bg-card">
       <div className="container mx-auto px-6">
@@ -36,12 +63,13 @@ const OutdoorLights = () => {
           </p>
         </div>
 
-        <div className="grid md:grid-cols-3 gap-8">
+        <div className="grid md:grid-cols-3 gap-8 mb-8">
           {products.map((product, index) => (
             <Card
               key={index}
-              className="overflow-hidden bg-muted border-border card-hover"
+              className="overflow-hidden bg-muted border-border card-hover cursor-pointer"
               style={{ animationDelay: `${index * 0.2}s` }}
+              onClick={() => setIsModalOpen(true)}
             >
               <div className="relative h-64 overflow-hidden">
                 <img
@@ -59,7 +87,22 @@ const OutdoorLights = () => {
           ))}
         </div>
 
- 
+        <div className="text-center">
+          <Button
+            onClick={() => setIsModalOpen(true)}
+            variant="outline"
+            className="border-primary text-primary hover:bg-primary hover:text-primary-foreground"
+          >
+            View All Products
+          </Button>
+        </div>
+
+        <ProductModal
+          open={isModalOpen}
+          onOpenChange={setIsModalOpen}
+          title="Outdoor Lights"
+          products={allProducts}
+        />
       </div>
     </section>
   );

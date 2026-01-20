@@ -4,6 +4,12 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { useToast } from "@/hooks/use-toast";
+import jaypeeLogo from "@/assets/Jaypee.png";
+import spaceMatrixLogo from "@/assets/Space Matrix.png";
+import kajariaLogo from "@/assets/Kajaria.png";
+import mahakLogo from "@/assets/Mahak.jpg";
+import signatureGlobalLogo from "@/assets/Signature Global.jpg";
+import sciLogo from "@/assets/scillogo.png";
 
 const Contact = () => {
   const { toast } = useToast();
@@ -65,14 +71,12 @@ const Contact = () => {
   };
 
   const clients = [
-    "JAYPEE",
-    "SPACE MATRIX",
-    "ISKCON",
-    "KAJARIA",
-    "SIR GANGA RAM CITY HOSPITAL",
-    "FC",
-    "CHAAYOS",
-    "WECA",
+    { name: "Jaypee", logo: jaypeeLogo },
+    { name: "Space Matrix", logo: spaceMatrixLogo },
+    { name: "Kajaria", logo: kajariaLogo },
+    { name: "Mahak", logo: mahakLogo },
+    { name: "Signature Global", logo: signatureGlobalLogo },
+    { name: "SCI", logo: sciLogo },
   ];
 
   return (
@@ -161,7 +165,7 @@ const Contact = () => {
                   <div>
                     <p className="font-semibold">Email</p>
                     <p className="text-muted-foreground">
-                      info@oraalighting.com
+                      info@oraalights.com
                     </p>
                   </div>
                 </div>
@@ -187,13 +191,17 @@ const Contact = () => {
 
             <div className="bg-background p-8 rounded-lg shadow-lg">
               <h3 className="text-xl font-bold mb-6">Our Clients</h3>
-              <div className="grid grid-cols-2 gap-4">
+              <div className="grid grid-cols-2 md:grid-cols-3 gap-6">
                 {clients.map((client, index) => (
                   <div
                     key={index}
-                    className="bg-muted p-4 rounded text-center text-sm font-semibold text-muted-foreground hover:text-foreground transition-colors"
+                    className="flex items-center justify-center bg-muted p-4 rounded-lg hover:bg-card transition-colors"
                   >
-                    {client}
+                    <img
+                      src={client.logo}
+                      alt={client.name}
+                      className="max-h-16 max-w-full object-contain"
+                    />
                   </div>
                 ))}
               </div>

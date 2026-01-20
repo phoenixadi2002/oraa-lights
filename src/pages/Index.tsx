@@ -3,6 +3,8 @@ import Hero from "@/components/Hero";
 import About from "@/components/About";
 import ArchitecturalLights from "@/components/ArchitecturalLights";
 import OutdoorLights from "@/components/OutdoorLights";
+import DecorativeLights from "@/components/DecorativeLights";
+import DMXLighting from "@/components/DMXLighting";
 import Customization from "@/components/Customization";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
@@ -15,6 +17,8 @@ const Index = () => {
       <About />
       <ArchitecturalLights />
       <OutdoorLights />
+      <DecorativeLights />
+      <DMXLighting />
       <Customization />
       <Contact />
       <Footer />

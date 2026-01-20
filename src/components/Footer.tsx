@@ -51,6 +51,14 @@ const Footer = () => {
               </li>
               <li>
                 <a
+                  href="#decorative"
+                  className="hover:text-primary transition-colors"
+                >
+                  Decorative Lights
+                </a>
+              </li>
+              <li>
+                <a
                   href="#customization"
                   className="hover:text-primary transition-colors"
                 >
@@ -81,11 +89,11 @@ const Footer = () => {
                 @oraa_lighting
               </a>
               <a
-                href="mailto:info@oraalighting.com"
+                href="mailto:info@oraalights.com"
                 className="flex items-center text-muted-foreground hover:text-primary transition-colors"
               >
                 <Mail size={20} className="mr-2" />
-                info@oraalighting.com
+                info@oraalights.com
               </a>
               <div className="flex items-center text-muted-foreground">
                 <Phone size={20} className="mr-2" />
