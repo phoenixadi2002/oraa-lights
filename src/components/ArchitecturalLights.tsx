@@ -3,8 +3,10 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import ProductModal from "@/components/ProductModal";
 import downlightsImg from "@/assets/downlights.jpg";
-import trackLightsImg from "@/assets/track-lights.jpg";
-import magneticLightsImg from "@/assets/magnetic-lights.jpg";
+import magneticLightsImg from "@/assets/magnetic-track.jpg";
+import stretchFabricImg from "@/assets/stretch-fabric.jpg";
+import ledBattensImg from "@/assets/led-battens.jpg";
+import spotLightsImg from "@/assets/spot-lights.jpg";
 
 const products = [
   {
@@ -13,14 +15,14 @@ const products = [
     image: downlightsImg,
   },
   {
-    title: "Track Lights",
-    description: "Adjustable spotlights on ceiling tracks, perfect for accent lighting and directional illumination",
-    image: trackLightsImg,
-  },
-  {
     title: "Magnetic Track Lights",
     description: "Innovative magnetic mounting system with sleek modern fixtures for flexible lighting configurations",
     image: magneticLightsImg,
+  },
+  {
+    title: "Stretch Fabric Light",
+    description: "Architectural lighting solution using tensioned fabric for large-scale uniform illumination",
+    image: stretchFabricImg,
   },
 ];
 
@@ -30,17 +32,17 @@ const allProducts = [
   {
     title: "LED Panels",
     description: "Energy-efficient flat panel lights for uniform illumination",
-    image: downlightsImg,
+    image: stretchFabricImg,
   },
   {
     title: "LED Battens",
     description: "Linear lighting solutions for commercial and residential spaces",
-    image: trackLightsImg,
+    image: ledBattensImg,
   },
   {
     title: "Spot Lights",
     description: "Focused directional lighting for highlighting specific areas",
-    image: magneticLightsImg,
+    image: spotLightsImg,
   },
 ];
 

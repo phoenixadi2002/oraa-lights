@@ -2,27 +2,27 @@ import { useState } from "react";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import ProductModal from "@/components/ProductModal";
-import decorative1Img from "@/assets/decorative1.webp";
-import decorative2Img from "@/assets/decorative2.webp";
-import decorative3Img from "@/assets/decorative3.webp";
-import decorative4Img from "@/assets/decorative4.jpg";
-import decorative5Img from "@/assets/decorative5.webp";
+import wallLightsImg from "@/assets/wall-lights.jpg";
+import pendantLightsImg from "@/assets/pendant-lights.jpg";
+import crystalLightsImg from "@/assets/crystal-lights.jpg";
+import tableLampsImg from "@/assets/table-lamps.jpg";
+import floorLampsImg from "@/assets/floor-lamps.jpg";
 
 const products = [
   {
     title: "Wall Lights",
     description: "Elegant wall-mounted fixtures that add sophistication and ambient lighting to any interior space",
-    image: decorative1Img,
+    image: wallLightsImg,
   },
   {
     title: "Pendant Lights",
     description: "Stylish hanging fixtures perfect for creating focal points and providing task lighting",
-    image: decorative2Img,
+    image: pendantLightsImg,
   },
   {
     title: "Chandeliers",
     description: "Luxurious statement pieces that combine crystal and metal for dramatic lighting effects",
-    image: decorative3Img,
+    image: pendantLightsImg,
   },
 ];
 
@@ -32,17 +32,17 @@ const allProducts = [
   {
     title: "Table Lamps",
     description: "Elegant desk and table illumination for functional and decorative purposes",
-    image: decorative4Img,
+    image: tableLampsImg,
   },
   {
     title: "Floor Lamps",
     description: "Statement lighting pieces that provide ambient and task lighting",
-    image: decorative5Img,
+    image: floorLampsImg,
   },
   {
     title: "Crystal Lights",
     description: "Premium crystal fixtures that create stunning light reflections",
-    image: decorative1Img,
+    image: crystalLightsImg,
   },
 ];
 

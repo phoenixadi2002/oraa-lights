@@ -1,4 +1,4 @@
-import trackLightsImg from "@/assets/track-lights.jpg";
+import dmxImg from "@/assets/dmx_lighting.png";
 
 const DMXLighting = () => {
   return (
@@ -15,9 +15,9 @@ const DMXLighting = () => {
             <div className="order-2 md:order-1">
               <div className="relative h-80 md:h-96 rounded-lg overflow-hidden">
                 <img
-                  src={trackLightsImg}
+                  src={dmxImg}
                   alt="DMX Lighting System"
-                  className="w-full h-full object-cover"
+                  className="w-full h-full object-contain"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-card/50 to-transparent" />
               </div>
@@ -25,16 +25,16 @@ const DMXLighting = () => {
 
             <div className="order-1 md:order-2">
               <p className="text-lg text-muted-foreground leading-relaxed">
-                DMX (Digital Multiplex) lighting systems provide advanced control and programming 
-                capabilities for dynamic lighting displays. Our DMX solutions enable precise color 
-                control, dimming, and sequencing, making them ideal for architectural lighting, 
-                stage productions, and commercial installations that require sophisticated lighting 
+                DMX (Digital Multiplex) lighting systems provide advanced control and programming
+                capabilities for dynamic lighting displays. Our DMX solutions enable precise color
+                control, dimming, and sequencing, making them ideal for architectural lighting,
+                stage productions, and commercial installations that require sophisticated lighting
                 effects and automation.
               </p>
               <p className="text-lg text-muted-foreground leading-relaxed mt-4">
-                With DMX technology, you can create stunning visual experiences, synchronize lighting 
-                with music or events, and achieve seamless color transitions across multiple fixtures. 
-                Perfect for hotels, restaurants, retail spaces, and entertainment venues seeking 
+                With DMX technology, you can create stunning visual experiences, synchronize lighting
+                with music or events, and achieve seamless color transitions across multiple fixtures.
+                Perfect for hotels, restaurants, retail spaces, and entertainment venues seeking
                 cutting-edge lighting solutions.
               </p>
             </div>

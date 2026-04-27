@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import logo from "@/assets/ORAA_Logo-removebg-preview.png";
+import logo from "@/assets/logo.png";
 
 const Navbar = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -31,14 +31,14 @@ const Navbar = () => {
           : "bg-transparent"
       }`}
     >
-      <div className="container mx-auto px-6 py-4">
+      <div className="container mx-auto px-6 py-2">
         <div className="flex items-center justify-between">
           <div className="text-2xl font-bold">
             <span className="text-gradient glow">
               <img
                 src={logo}
                 alt="logo"
-                className="h-12 w-12"
+                className="h-20 w-auto"
               ></img>{" "}
             </span>
           </div>

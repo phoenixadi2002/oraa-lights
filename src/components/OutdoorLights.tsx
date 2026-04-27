@@ -2,27 +2,25 @@ import { useState } from "react";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import ProductModal from "@/components/ProductModal";
-import wallLightsImg from "@/assets/wall-lights.jpg";
-import gateLightsImg from "@/assets/gate-lights.jpg";
-import facadeLightsImg from "@/assets/facade-lights.jpg";
-import outdoor1Img from "@/assets/outdoor1.webp";
-import outdoor2Img from "@/assets/outdoor2.webp";
+import landscapeLightsImg from "@/assets/landscape-lights.jpg";
+import securityLightsImg from "@/assets/security-lights.jpg";
+import poolLightsImg from "@/assets/pool-lights.jpg";
 
 const products = [
   {
-    title: "Outdoor Decorative",
-    description: "Beautifully crafte outdoor decorative light as per your choice to set up ambience & lift up your mood",
-    image: wallLightsImg,
-  },
-  {
     title: "Landscape Lights",
     description: "Hold on your breathe to enjoy the scenic beauty with our stunning landscape lights",
-    image: gateLightsImg,
+    image: landscapeLightsImg,
   },
   {
-    title: "Facade Lights",
-    description: "Dramatic architectural illumination systems for building exteriors with dynamic color options",
-    image: facadeLightsImg,
+    title: "Security Lights",
+    description: "Bright, motion-activated lights for safety and security",
+    image: securityLightsImg,
+  },
+  {
+    title: "Pool Lights",
+    description: "Waterproof lighting for pools and water features",
+    image: poolLightsImg,
   },
 ];
 
@@ -32,17 +30,12 @@ const allProducts = [
   {
     title: "Garden Lights",
     description: "Elegant lighting solutions for gardens and pathways",
-    image: outdoor1Img,
+    image: landscapeLightsImg,
   },
   {
-    title: "Security Lights",
-    description: "Bright, motion-activated lights for safety and security",
-    image: outdoor2Img,
-  },
-  {
-    title: "Pool Lights",
-    description: "Waterproof lighting for pools and water features",
-    image: gateLightsImg,
+    title: "Facade Lights",
+    description: "Dramatic architectural illumination systems for building exteriors",
+    image: securityLightsImg,
   },
 ];
 

@@ -1,5 +1,6 @@
 import { Instagram } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import customizationImg from "@/assets/customization_capability.jpg";
 import customize1 from "@/assets/customize1.jpeg";
 import customize2 from "@/assets/customize2.jpeg";
 import customize3 from "@/assets/customize3.jpeg";
@@ -13,7 +14,7 @@ const Customization = () => {
   // Placeholder grid items for customization showcase
   const galleryItems = Array(8).fill(null);
   const galleryImages = [
-    customize1,
+    customizationImg,
     customize2,
     customize3,
     customize4,
